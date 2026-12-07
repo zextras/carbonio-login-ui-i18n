@@ -4,7 +4,7 @@
     "changePassword_error_confirmPassword": "Les contrasenyes no coincideixen!",
     "changePassword_error_maxLength": "La longitud màxima de la contrasenya és de {0} caràcters",
     "changePassword_error_minLength": "La longitud mínima de la contrasenya és de {0} caràcters",
-    "changePassword_oldPassword": "Contrasenya",
+    "changePassword_oldPassword": "Contrasenya antiga",
     "forget_password": "Contrasenya oblidada",
     "error": {
         "something_went_wrong": "Alguna cosa ha anat malament",
@@ -19,5 +19,22 @@
     "details": "Detalls",
     "password": "Contrasenya",
     "username": "Nom d’usuari",
-    "validate_code": "Valida codi"
+    "validate_code": "Valida codi",
+    "auth_not_valid": "La política d'autenticació necessita passos addicionals: per a més informació contacteu amb l'administrador",
+    "cant_login": "No es pot iniciar sessió ara mateix",
+    "carbonio_authentication": "Autenticació de Carbonio",
+    "changePassword_confirm_label": "Canvieu la contrasenya i inicieu sessió",
+    "changePassword_error_block_common_words": "La contrasenya no és vàlida: sembla massa comú: {{str}}",
+    "changePassword_error_block_personal_data": "La contrasenya no és vàlida: conté un nom d'usuari o altres dades personals: {{str}}",
+    "changePassword_error_minDigitsOrPuncs": "S'esperen, com a mínim, {{num}} caracters numèrics o signes de puntuació",
+    "changePassword_error_minNumericChars": "S'esperen, com a mínim, {{num}} caracters numèrics",
+    "changePassword_error_minPunctuationChars": "S'esperen, com a mínim, {{num}} signes de puntuació",
+    "changePassword_error_minUppercaseChars": "S'esperen, com a mínim, {{num}} majúscules",
+    "changePassword_error_passwordLocked": "La contrasenya està bloquejada i no es pot canviar",
+    "changePassword_error_passwordRecentlyUsed": "La contrasenya ja s'ha utilitzat recentment",
+    "changePassword_error_minLowerCaseChars": "S'esperen, com a mínim, {num}} caracters en minúscula",
+    "changePassword_title": "Canvieu la contrasenya",
+    "choose_otp": "Seleccioneu el mètode OTP",
+    "credentials_not_valid": "Les credencials no són vàlides. Comproveu les dades i torneu a intentar-ho",
+    "login": "Inicieu la sessió"
 }
