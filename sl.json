@@ -24,7 +24,7 @@
     "login_saml": "Prijava SAML",
     "offline": "Trenutno ste brez povezave, preverite svojo internetno povezavo",
     "password": "Geslo",
-    "trust_device_and_ip": "Zaupajte tej napravi in IP-naslovu",
+    "trust_device_and_ip": "Zaupajte tej napravi ali IP-naslovu",
     "two_step_authentication": "Preverjanje pristnosti v dveh korakih",
     "type_otp": "Tukaj vnesite enkratno geslo (OTP)",
     "unsupported_version": "Strežnik je poslal neveljaven odziv. Obrnite se na svojega skrbnika strežnika",
@@ -60,10 +60,35 @@
     "resend_code_notes": "Ne vidite kode v svojem nabiralniku? Počakajte nekaj minut ali preverite mapo z vsiljeno pošto. Če kode še vedno ne vidite, kliknite na \"Znova pošlji kodo\".",
     "error": {
         "something_went_wrong": "Nekaj je šlo narobe",
-        "loading_page": "Oprostite, pri nalaganju te strani je prišlo do napake.",
+        "loading_page": "Žal je pri nalaganju te strani prišlo do napake.",
         "contact_support": "Stopite v stik s podporo ali poskusite osvežiti stran"
     },
     "button": {
         "refresh_page": "OSVEŽI"
-    }
+    },
+    "otp_method_disabled": "Ta način preverjanja pristnosti z OTP je onemogočen. Za ponovno omogočanje se obrnite na skrbnika sistema.",
+    "back_to_login_page": "Nazaj na prijavno stran",
+    "otp_wizard_title": "Vaša organizacija je uvedla dvostopenjsko preverjanje pristnosti za izboljšanje varnosti vašega računa.",
+    "otp_wizard_description": "Preden začnete, določite edinstveno ime, da ga boste pozneje lažje prepoznali v varnostnih nastavitvah.",
+    "otp_wizard_input_label": "Vnesite ime, ki si ga boste zlahka zapomnili",
+    "otp_wizard_input_placeholder": "Vnesite edinstveno ime",
+    "otp_wizard_input_hint": "Največ 20 znakov. Ne uporabljajte posebnih znakov, presledkov ali vezajev.",
+    "proceed_with_configuration": "Nadaljuj z nastavitvijo",
+    "otp_setup_description": "Nastavite storitev dvostopenjskega preverjanja pristnosti (2FA) po naslednjih preprostih korakih:",
+    "otp_setup_step1_title": "Korak 1",
+    "otp_setup_step1_scan_qr": "Z aplikacijo za preverjanje pristnosti optično preberite spodnjo kodo QR",
+    "otp_setup_cant_scan": "Ne morete optično prebrati kode? V aplikacijo za preverjanje pristnosti vnesite to skrivno kodo",
+    "otp_setup_step2_title": "Korak 2",
+    "otp_setup_step2_enter_code": "Vnesite 6-mestno kodo, ki jo ustvari vaša aplikacija za preverjanje pristnosti",
+    "otp_setup_code_placeholder": "Vnesite ustvarjeno 6-mestno kodo",
+    "otp_setup_code_error": "Koda je napačna ali je potekla. Poskusite znova. (Preostalo število poskusov: {{count}})",
+    "otp_setup_code_error_generic": "Zaradi vaše varnosti je bil dostop omejen zaradi prevelikega števila napačnih poskusov. Znova naložite stran, da ponovno začnete postopek nastavitve dvostopenjskega preverjanja pristnosti (2FA)",
+    "remember_device_or_ip": "Zapomni si to napravo ali naslov IP",
+    "verify_and_proceed": "Preveri in nadaljuj",
+    "backup_codes_description": "Prenesite ali natisnite te kode in jih shranite na varno mesto. Potrebovali jih boste za prijavo, če izgubite dostop do mobilne naprave ali aplikacije za preverjanje pristnosti.",
+    "copy": "Kopiraj",
+    "save_as_txt": "Shrani kot TXT",
+    "backup_codes_confirm_saved": "Shranil sem te rezervne kode (obvezno)",
+    "login_to_my_workspace": "Prijava v moj delovni prostor",
+    "otp_max_attempts": "Neveljavna koda OTP. Dosegli ste največje dovoljeno število poskusov"
 }
